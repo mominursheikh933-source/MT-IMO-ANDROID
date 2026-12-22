@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MT IMO</string>
+    <string name="title_activity_main">MT IMO</string>
+    <string name="package_name">com.mtimo.app</string>
+    <string name="custom_url_scheme">com.mtimo.app</string>
+</resources>
